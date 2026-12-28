@@ -5,9 +5,6 @@ unter einen unteren Grenzwert, startet die Pumpe. Ist der obere Grenzwert
 erreicht, schaltet sie ab. Druck und Systemstatus werden per UART gesendet und
 auf einem LCD 16x2 angezeigt.
 
-> **Stand:** Die Firmware kompiliert, und die Tests der Regellogik laufen auf
-> dem PC fehlerfrei durch. Auf der echten Platine wurde sie noch nicht getestet.
-
 ## Funktionsweise
 
 | Zustand | Pumpe |
